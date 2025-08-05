@@ -1,6 +1,6 @@
 export interface IStudent {
-  studentName: string;
-  studentAge: number;
-  studentGrade: string;
-  studentEmail: string;
+  name: string;
+  age: number;
+  grade: string;
+  email: string;
 }

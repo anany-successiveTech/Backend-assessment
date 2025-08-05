@@ -3,7 +3,7 @@ import mongoose from "mongoose";
 const studentSchema = new mongoose.Schema({
   name: {
     type: String,
-    require: true,
+    required: true,
     maxlength: 30,
     trim: true,
   },
@@ -11,17 +11,17 @@ const studentSchema = new mongoose.Schema({
     type: Number,
     trim: true,
     maxlength: 100,
-    require: true,
+    required: true,
   },
   grade: {
     type: String,
-    require: true,
+    required: true,
     maxlength: 2,
     trim: true,
   },
   email: {
     type: String,
-    require: true,
+    required: true,
     unique: true,
     trim: true,
   },

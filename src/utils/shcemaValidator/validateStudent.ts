@@ -1,14 +1,13 @@
-import Joi, { ObjectSchema } from "joi";
-interface validate{
-    name: string;
-    email:string;
-    age:number;
-    grade:string;
-}
-const validateStudent: Joi.ObjectSchema<validate> = Joi.object({
+import Joi from "joi";
+
+export const studentSignupSchema = Joi.object({
   name: Joi.string().required().min(4).max(30),
   email: Joi.string().email().required(),
   age: Joi.number().required().max(100),
   grade: Joi.string().required(),
 });
-export default validateStudent;
+
+export const studentLoginSchema = Joi.object({
+  email: Joi.string().required().email(),
+  password: Joi.string().required().min(4).max(12),
+});
